@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>แบบฟอร์มเช็คอิน</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h2>แบบฟอร์มเช็คอิน</h2>
+    <form id="checkinForm">
+      <label>ชื่อผู้เข้าพัก</label>
+      <input type="text" name="guestName" required />
+
+      <label>จองในนาม</label>
+      <input type="text" name="bookedBy" />
+
+      <label>เช็คอินเวลา</label>
+      <input type="datetime-local" name="checkinTime" />
+
+      <label>ห้องพักเลขที่</label>
+      <input type="text" name="roomNumber" required />
+
+      <label>เวลาอาหารเช้า (ถ้ามี)</label>
+      <input type="text" name="breakfastTime" />
+
+      <label>ยอดรวม</label>
+      <input type="number" name="totalAmount" required />
+
+      <label>ยอดชำระ ณ วันเช็คอิน</label>
+      <input type="number" name="paidAmount" required />
+
+      <label>ช่องทางการชำระ (โอน จำนวน...)</label>
+      <input type="text" name="transferAmount" />
+
+      <label>ช่องทางการชำระ (เงินสด จำนวน...)</label>
+      <input type="text" name="cashAmount" />
+
+      <label>ยอดมัดจำกุญแจ</label>
+      <input type="number" name="keyDeposit" />
+
+      <label>ช่องทางการชำระ (โอน จำนวน...)</label>
+      <input type="text" name="depositTransfer" />
+
+      <label>ช่องทางการชำระ (เงินสด จำนวน...)</label>
+      <input type="text" name="depositCash" />
+
+      <label>แนบภาพ (เช่น บัตรประชาชน, สลิป)</label>
+      <input type="file" name="attachment" accept="image/*" />
+
+      <label>หมายเหตุ</label>
+      <textarea name="note"></textarea>
+
+      <button type="submit">อัปโหลด & แสดงผล</button>
+    </form>
+
+    <div id="resultContainer" style="display:none;"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
